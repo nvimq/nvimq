@@ -4,7 +4,7 @@
 
 **Senior DevSecOps / Platform Engineer · SRE · Application Security**
 
-I put security in the delivery path: policy-checked deploys, short-lived secrets, signed artifacts and alerts on what users actually feel.
+I build platforms where the secure path is also the fastest path to production.
 
 Open to remote · full-time or B2B · Kazakhstan (UTC+5)
 
@@ -35,16 +35,17 @@ I'm Nurdaulet Bolat, a Senior DevSecOps / Platform Engineer and SRE with an appl
 
 Public reference labs that run locally with free tools. They are not client code; client work stays under NDA.
 
-| Project | What it shows | Stack |
-| :--- | :--- | :--- |
-| [devsecops-reference](https://github.com/nvimq/devsecops-reference) | Policy-as-code with tests, hardened Terraform and Kubernetes, Istio mTLS and a secure CI/CD pipeline. | OPA · Kyverno · Terraform · Istio |
-| [gitops-vault-golden-path](https://github.com/nvimq/gitops-vault-golden-path) | A golden path with short-lived database credentials and self-healing rollback by `git revert`. | Argo CD · Vault · Go · kind |
-| [kyverno-go-admission-lab](https://github.com/nvimq/kyverno-go-admission-lab) | Admission control that injects secure defaults and rejects root, privileged and untrusted pods. | Kyverno · Go · Kubernetes |
-| [secure-gitlab-ci-supply-chain](https://github.com/nvimq/secure-gitlab-ci-supply-chain) | Supply chain templates with SBOM, image signing and a policy gate with expiring waivers. | GitLab CI · Trivy · cosign · CycloneDX |
-| [slo-burn-rate-alerts](https://github.com/nvimq/slo-burn-rate-alerts) | Multi-window, multi-burn-rate SLO alerts proven with unit tests. | Prometheus · Alertmanager · promtool |
-| [soc2-evidence-collector](https://github.com/nvimq/soc2-evidence-collector) | SOC 2 evidence from AWS and GitLab in signed, tamper-evident bundles. | Python · AWS · GitLab · Ed25519 |
-| [shipyard](https://github.com/nvimq/shipyard) | A deployment orchestrator with Prometheus health gates and automatic rollback. | Go · Helm · Ansible · PostgreSQL |
-| [platform-stack](https://github.com/nvimq/platform-stack) | A platform repo for mixed Kubernetes and Windows estates. | GitLab CI · VictoriaMetrics · Ansible · Terraform |
+<table>
+<tr><th align="left">Project</th><th align="left">What it shows</th><th align="left">Stack</th></tr>
+<tr><td nowrap><a href="https://github.com/nvimq/devsecops-reference">devsecops-reference</a></td><td>Policy-as-code with tests, hardened Terraform and Kubernetes, Istio mTLS and a secure CI/CD pipeline.</td><td>OPA · Kyverno · Terraform · Istio</td></tr>
+<tr><td nowrap><a href="https://github.com/nvimq/gitops-vault-golden-path">gitops-vault-golden-path</a></td><td>A golden path with short-lived database credentials and self-healing rollback by <code>git revert</code>.</td><td>Argo CD · Vault · Go · kind</td></tr>
+<tr><td nowrap><a href="https://github.com/nvimq/kyverno-go-admission-lab">kyverno-go-admission-lab</a></td><td>Admission control that injects secure defaults and rejects root, privileged and untrusted pods.</td><td>Kyverno · Go · Kubernetes</td></tr>
+<tr><td nowrap><a href="https://github.com/nvimq/secure-gitlab-ci-supply-chain">secure-gitlab-ci-supply-chain</a></td><td>Supply chain templates with SBOM, image signing and a policy gate with expiring waivers.</td><td>GitLab CI · Trivy · cosign · CycloneDX</td></tr>
+<tr><td nowrap><a href="https://github.com/nvimq/slo-burn-rate-alerts">slo-burn-rate-alerts</a></td><td>Multi-window, multi-burn-rate SLO alerts proven with unit tests.</td><td>Prometheus · Alertmanager · promtool</td></tr>
+<tr><td nowrap><a href="https://github.com/nvimq/soc2-evidence-collector">soc2-evidence-collector</a></td><td>SOC 2 evidence from AWS and GitLab in signed, tamper-evident bundles.</td><td>Python · AWS · GitLab · Ed25519</td></tr>
+<tr><td nowrap><a href="https://github.com/nvimq/shipyard">shipyard</a></td><td>A deployment orchestrator with Prometheus health gates and automatic rollback.</td><td>Go · Helm · Ansible · PostgreSQL</td></tr>
+<tr><td nowrap><a href="https://github.com/nvimq/platform-stack">platform-stack</a></td><td>A platform repo for mixed Kubernetes and Windows estates.</td><td>GitLab CI · VictoriaMetrics · Ansible · Terraform</td></tr>
+</table>
 
 Also public: [cloudshell](https://github.com/nvimq/cloudshell) (my writeup labs on a free Google Cloud Shell) · [leetcode-cli](https://github.com/nvimq/leetcode-cli) (LeetCode from the terminal, in Go).
 
