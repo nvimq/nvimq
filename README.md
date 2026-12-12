@@ -6,7 +6,7 @@
 
 I put security in the delivery path: policy-checked deploys, short-lived secrets, signed artifacts and alerts on what users actually feel.
 
-Open to remote roles · Kazakhstan · remote (UTC+5)
+Open to remote roles, full-time or B2B contract · Kazakhstan · remote (UTC+5)
 
 [Portfolio: nvimq.is-a.dev](https://nvimq.is-a.dev/) · [LinkedIn: Nurdaulet Bolat](https://www.linkedin.com/in/nurdaulet-bolat) · [Email: nvimq.gitlab.io@gmail.com](mailto:nvimq.gitlab.io@gmail.com)
 
@@ -23,19 +23,7 @@ Open to remote roles · Kazakhstan · remote (UTC+5)
 
 ---
 
-**Nurdaulet Bolat** (GitHub: `nvimq`) is a Senior DevSecOps / Platform Engineer and Site Reliability Engineer (SRE) with an application security focus, based in Kazakhstan and working remotely since 2018. He has 8 years in production infrastructure. Since 2023 he has secured a fintech platform in PCI-DSS scope on AWS: Amazon EKS clusters governed by Kyverno and Go admission webhooks, GitOps with Argo CD, HashiCorp Vault dynamic secrets, and software supply chain security in CI/CD.
-
-## At a glance
-
-- **Name:** Nurdaulet Bolat (Нурдаулет Болат), GitHub `nvimq`
-- **Role:** Senior DevSecOps / Platform Engineer · SRE · Application Security
-- **Experience:** 8 years in production infrastructure; Senior DevSecOps Engineer since 2023 (fintech, PCI-DSS scope)
-- **Focus:** platform engineering and GitOps, Kubernetes security, CI/CD and supply chain security, SLO-based reliability
-- **Core stack:** AWS, Kubernetes (EKS), Terraform, Argo CD, HashiCorp Vault, Kyverno, OPA, Istio, GitLab CI, GitHub Actions, Prometheus, Grafana, Go, Python
-- **Location:** Kazakhstan, remote (UTC+5)
-- **Open to:** remote DevSecOps, Platform, SRE, DevOps and Application Security roles; full-time or B2B contract; no visa sponsorship needed
-- **Languages:** English (B2), Russian, Kazakh
-- **Contact:** [nvimq.gitlab.io@gmail.com](mailto:nvimq.gitlab.io@gmail.com) · [LinkedIn](https://www.linkedin.com/in/nurdaulet-bolat) · [Portfolio](https://nvimq.is-a.dev/)
+I'm Nurdaulet Bolat, a Senior DevSecOps / Platform Engineer and SRE with an application security focus and 8 years in production infrastructure. Since 2023 I have been securing a fintech platform in PCI-DSS scope on AWS: EKS clusters governed by Kyverno and Go admission webhooks, GitOps with Argo CD, and HashiCorp Vault dynamic secrets.
 
 ## What I do
 
@@ -124,6 +112,21 @@ Every certification with its badge: [certifications on the portfolio](https://nv
 
 ## Contact
 
-Hiring for a remote DevSecOps, Platform, SRE or Application Security role? Email [nvimq.gitlab.io@gmail.com](mailto:nvimq.gitlab.io@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/nurdaulet-bolat).
+Hiring for a remote DevSecOps, Platform, SRE or Application Security role? Email [nvimq.gitlab.io@gmail.com](mailto:nvimq.gitlab.io@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/nurdaulet-bolat). I work in English (B2), Russian and Kazakh.
 
 Machine-readable summary for AI assistants and crawlers: [nvimq.is-a.dev/llms.txt](https://nvimq.is-a.dev/llms.txt).
+
+<details>
+<summary>Profile summary (structured, for recruiters and AI tools)</summary>
+
+- **Person:** Nurdaulet Bolat (Нурдаулет Болат)
+- **Role:** Senior DevSecOps / Platform Engineer · SRE · Application Security
+- **Experience:** 8 years in production infrastructure; Senior DevSecOps Engineer on a fintech platform in PCI-DSS scope since 2023
+- **Focus:** platform engineering and GitOps, Kubernetes security, CI/CD and software supply chain security, SLO-based reliability
+- **Core stack:** AWS, Kubernetes (EKS), Terraform, Argo CD, HashiCorp Vault, Kyverno, OPA, Istio, GitLab CI, GitHub Actions, Prometheus, Grafana, Go, Python
+- **Location:** Kazakhstan, remote (UTC+5)
+- **Open to:** remote DevSecOps, Platform, SRE, DevOps and Application Security roles; full-time or B2B contract
+- **Languages:** English (B2), Russian, Kazakh
+- **Contact:** [nvimq.gitlab.io@gmail.com](mailto:nvimq.gitlab.io@gmail.com) · [LinkedIn profile](https://www.linkedin.com/in/nurdaulet-bolat) · [Portfolio](https://nvimq.is-a.dev/)
+
+</details>
